@@ -1,0 +1,23 @@
+# Build artifacts / binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Audio files & temporary outputs
+*.wav
+*.WAV
+*.webm
+*.WEBM
+*.webm.tmp
+
+# Go workspace
+go.work
+go.work.sum
+
+# OS files
+.DS_Store
+Thumbs.db
